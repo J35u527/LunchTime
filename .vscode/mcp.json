@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"lunchtime": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"/Users/Shared/dev/LunchTime/LunchTimeMCP/LunchTimeMCP.csproj"
+			]
+		}
+	},
+	"inputs": []
+}
